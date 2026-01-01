@@ -1,0 +1,26 @@
+<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="anvilGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="50%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <!-- Anvil body -->
+  <path
+    d="M8 28 L12 18 L28 18 L32 28 L34 28 L34 32 L6 32 L6 28 Z"
+    fill="url(#anvilGradient)"
+  />
+  <!-- Anvil horn -->
+  <path
+    d="M28 22 L38 24 L38 26 L28 26 Z"
+    fill="url(#anvilGradient)"
+  />
+  <!-- Anvil top -->
+  <rect x="10" y="14" width="20" height="4" rx="1" fill="url(#anvilGradient)" />
+  <!-- Sparks -->
+  <circle cx="15" cy="10" r="2" fill="#fbbf24" />
+  <circle cx="22" cy="8" r="1.5" fill="#fb923c" />
+  <circle cx="26" cy="11" r="1" fill="#fcd34d" />
+</svg>
+
